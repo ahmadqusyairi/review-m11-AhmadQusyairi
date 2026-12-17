@@ -90,5 +90,5 @@ Model berhasil memahami pertanyaan dalam bahasa Indonesia dan memberikan 7 rekom
 1. Dan, Y., Lei, Z., Gu, Y., Li, Y., Yin, J., dkk. (2023). EduChat: A Large-Scale Language Model-based Chatbot System for Intelligent Education. *arXiv preprint arXiv:2308.02773*. https://arxiv.org/abs/2308.02773
 2. Repositori GitHub EduChat: https://github.com/icalk-nlp/EduChat
 
-## Catatan:
+## 10. Catatan:
 **Link colab saya coba ini :** https://colab.research.google.com/drive/1PyCj2nM8MAsQwp2A3CoAYRYnbYeMfpWg?usp=sharing
