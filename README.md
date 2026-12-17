@@ -69,3 +69,5 @@ Model `EduChat 1.8B Qwen1.5` berhasil dimuat ke GPU T4 (291/291 *weights* termua
 - **Judul Paper:** *EduChat: A Large-Scale Language Model-based Chatbot System for Intelligent Education* (Yuhao Dan, Zhikai Lei, Yiyang Gu, Yong Li, Jianghao Yin, dkk., 2023)
 - **Link Paper (arXiv):** https://arxiv.org/abs/2308.02773
 - **Link Repositori GitHub Acuan:** https://github.com/icalk-nlp/EduChat
+
+- **Link colab saya coba ini :** https://colab.research.google.com/drive/1PyCj2nM8MAsQwp2A3CoAYRYnbYeMfpWg?usp=sharing
